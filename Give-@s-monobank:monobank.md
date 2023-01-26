@@ -11,7 +11,7 @@ _All parameters are optional. Parameters should be separated by a comma._
 
 - ### `LootTable`: 
    - Inventory loot table. Same as in vanilla chests.
-   - `LooTableSeed` can also be specified.
+   - `LootTableSeed` can also be specified.
 
 _**LootTable will be instantly unpacked if Monobank is unlocked (when placed).**_
 
