@@ -1,4 +1,6 @@
-You can create advancement that checks for the amount of specific item in a Monobank. This can be useful for modpack developers to basically check how many items player has aquired. I'd even say this feature alone can be a reason for a mod to be created. 
+#### You can create advancement that checks for the amount of specific item in a Monobank. 
+
+This can be useful for modpack developers to basically check how many items player has aquired. I'd even say this feature alone can be a reason for a mod to be created. 
 ###### _This was the reason this mod was created. If you haven't figured out by now :)_
 
 ---
