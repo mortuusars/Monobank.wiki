@@ -34,9 +34,9 @@ _Example: `Lock:{Locked:1b,CombinationTable:"monobank:combination/village/taiga"
 
 -- 
 
-Final command:
+Full command example:
 
-`/give @s monobank:monobank{BlockEntityTag:{Owner:{Type:"npc"},LootTable:"monobank:monobank/village/taiga",Lock:{Locked:1b,CombinationTable:"monobank:combination/village/taiga"}}}`
+`/give @s monobank:monobank{BlockEntityTag:{LootTable:"monobank:monobank/village/taiga",Owner:{Type:"npc"},Lock:{Locked:1b,CombinationTable:"monobank:combination/village/taiga"}}}`
 
 
 
