@@ -1,4 +1,4 @@
-To create a Monobank with custom combinations, loot-tables etc... for use in structures / maps / quest rewards you can use /give command.
+To create a Monobank with custom combinations, loot-tables etc. for use in structures / maps / quest rewards you can use /give command.
 
 The procedure is similar to vanilla chests:
 
